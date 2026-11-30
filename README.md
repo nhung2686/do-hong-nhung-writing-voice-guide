@@ -19,17 +19,17 @@ It is built from real writing samples and practical writing tasks, with the goal
 
 ## Project Components
 
-### 1. Writing Voice Guide
-A structured set of writing principles, tone guidelines, and instructions for consistent communication.
+### 1. Personal Writing Voice Guide
+A structured framework defining writing principles, tone, style, vocabulary, and guidelines for consistent communication.
 
-### 2. Writing Samples
-Real writing examples used to identify and understand personal writing characteristics.
+### 2. Test Drafts
+Selected writing exercises used to test and refine the voice guidelines across different communication contexts.
 
-### 3. Test Drafts
-Practical writing exercises used to test how effectively the voice guidelines can be applied.
+### 3. Source & Methodology
+Documentation of the reference materials, development process, testing approach, and project limitations.
 
 ### 4. Reusable Instructions
-A set of instructions designed for use in ChatGPT Projects to support consistent writing across future tasks.
+A set of practical instructions designed for use in ChatGPT Projects to support consistent writing across future tasks.
 
 ## Applications
 
