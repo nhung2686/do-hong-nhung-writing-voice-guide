@@ -22,12 +22,8 @@ It is built from real writing samples and practical writing tasks, with the goal
 ### 1. [Personal Writing Voice Guide](voice-guide/PERSONAL_WRITING_VOICE_GUIDE.md)
 A structured framework defining writing principles, tone, style, vocabulary, and guidelines for consistent communication.
 
-### 2. Test Drafts
-
-Selected writing exercises used to test and refine the voice guidelines across different communication contexts.
-
-- [Financial Market Group Introduction](test-drafts/01-financial-market-group-introduction.md)
-- [Professional About Me](test-drafts/02-professional-about-me.md)
+- [Financial Market Group Introduction](test-drafts/test-drafts/01-financial-market-group-introduction.md)
+- [Professional About Me](test-drafts/test-drafts/02-professional-about-me.md)
 
 ### 3. Source & Methodology
 Documentation of the reference materials, development process, testing approach, and project limitations.
