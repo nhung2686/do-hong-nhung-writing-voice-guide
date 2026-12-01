@@ -19,7 +19,7 @@ It is built from real writing samples and practical writing tasks, with the goal
 
 ## Project Components
 
-### 1. Personal Writing Voice Guide
+### 1. [Personal Writing Voice Guide](voice-guide/PERSONAL_WRITING_VOICE_GUIDE.md)
 A structured framework defining writing principles, tone, style, vocabulary, and guidelines for consistent communication.
 
 ### 2. Test Drafts
