@@ -28,7 +28,7 @@ Selected writing exercises used to test and refine the voice guidelines across d
 
 - [Financial Market Group Introduction](test-drafts/01-financial-market-group-introduction.md)
 - [Professional About Me](test-drafts/02-professional-about-me.md)
-
+ 
 ### 3. Source & Methodology
 Documentation of the reference materials, development process, testing approach, and project limitations.
 
