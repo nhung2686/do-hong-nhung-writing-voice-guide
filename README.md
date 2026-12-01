@@ -7,7 +7,7 @@
 
 The Do Hong Nhung Writing Voice Guide is a reusable writing framework developed to help maintain a consistent, natural, clear, and professional writing style across different communication contexts.
 
-It is built from real writing samples and practical writing tasks, with the goal of preserving an authentic personal voice while adapting communication to different audiences and purposes.
+The guide was developed through practical writing exercises, iterative feedback, and refinement of personal writing preferences. It aims to preserve an authentic writing voice while adapting communication to different audiences and purposes.
 
 ## Project Objectives
 
